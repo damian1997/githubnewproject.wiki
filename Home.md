@@ -1,7 +1,6 @@
 ```
-{% if !data.items %}
-  No items found
-{% else %}
-  There are items found in data.items
-{% endif %}
+{% for item in data.items %}
+  <h1>{{ item.title }}</h1>
+  <p>{{ item.description }}</p>
+{% endfor %}
 ```
